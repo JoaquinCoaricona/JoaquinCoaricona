@@ -6,7 +6,7 @@
 
 - Soy estudiante de 5.º año de Ingeniería en Sistemas de Información en la UTN, a dos materias de finalizar la carrera.
 - Me enfoco en el desarrollo web Full-Stack con el ecosistema **MERN** (MongoDB, Express, React, Node.js).
-- Actualmente busco mi primera experiencia profesional como desarrollador web Full-Stack Junior para participar en proyectos donde pueda seguir aprendiendo y aportar desde el desarrollo.
+
 
 ---
 
